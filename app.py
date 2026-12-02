@@ -122,6 +122,6 @@ elif choice == "Upload New Video":
 st.markdown("""
     <hr>
     <p style="text-align:center; color:gray; font-size:14px;">
-    Built by <b>Ritesh and Deepthi</b> | Powered by Whisper and Transformers models 🚀
+    | Powered by Whisper and Transformers models 🚀
     </p>
 """, unsafe_allow_html=True)

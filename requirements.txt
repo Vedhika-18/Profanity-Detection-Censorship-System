@@ -1,0 +1,5 @@
+streamlit==1.65.0
+openai-whisper==20250625
+transformers==5.19.0
+pydub==0.25.1
+moviepy==2.2.1
